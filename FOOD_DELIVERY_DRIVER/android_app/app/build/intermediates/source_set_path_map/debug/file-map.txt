@@ -1,0 +1,58 @@
+com.fooddelivery.driver.app-pngs-0 C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\build\generated\res\pngs\debug
+com.fooddelivery.driver.app-resValues-1 C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\build\generated\res\resValues\debug
+com.fooddelivery.driver.app-packageDebugResources-2 C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.fooddelivery.driver.app-packageDebugResources-3 C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.fooddelivery.driver.app-merged_res-4 C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\build\intermediates\merged_res\debug
+com.fooddelivery.driver.app-debug-5 C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\debug\res
+com.fooddelivery.driver.app-main-6 C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\res
+com.fooddelivery.driver.app-navigation-runtime-2.7.7-7 C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\09e6e0c377642d4f7381b905f56c846f\transformed\navigation-runtime-2.7.7\res
+com.fooddelivery.driver.app-jetified-lifecycle-viewmodel-ktx-2.6.2-8 C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\0fdfc55249099afff678e7b34d6a82e4\transformed\jetified-lifecycle-viewmodel-ktx-2.6.2\res
+com.fooddelivery.driver.app-jetified-savedstate-1.2.1-9 C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\149b867ec9efc731e95f98cc5a3fe8af\transformed\jetified-savedstate-1.2.1\res
+com.fooddelivery.driver.app-jetified-circleimageview-3.1.0-10 C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\166075b14a8067dcc5f4d63b82bd8289\transformed\jetified-circleimageview-3.1.0\res
+com.fooddelivery.driver.app-jetified-lifecycle-livedata-core-ktx-2.6.2-11 C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\17b977809c0a5a50560fba07584cad0a\transformed\jetified-lifecycle-livedata-core-ktx-2.6.2\res
+com.fooddelivery.driver.app-fragment-1.6.2-12 C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\23de342a788f60469fcd2477b382b096\transformed\fragment-1.6.2\res
+com.fooddelivery.driver.app-jetified-core-ktx-1.13.0-13 C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\26a74f8e905ad5461fa6f837d3dfbc62\transformed\jetified-core-ktx-1.13.0\res
+com.fooddelivery.driver.app-slidingpanelayout-1.2.0-14 C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\28ddf57aa3d45da8bb749dd929c60436\transformed\slidingpanelayout-1.2.0\res
+com.fooddelivery.driver.app-jetified-ucrop-2.2.6-15 C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\2ff423e5ffcde7f2d55308704ff9c1a2\transformed\jetified-ucrop-2.2.6\res
+com.fooddelivery.driver.app-jetified-fragment-ktx-1.6.2-16 C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\3002acd194da895f53dc6ad4faed5f28\transformed\jetified-fragment-ktx-1.6.2\res
+com.fooddelivery.driver.app-recyclerview-1.3.2-17 C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\30e399566d5c4a688e2a41d6a221c47c\transformed\recyclerview-1.3.2\res
+com.fooddelivery.driver.app-navigation-common-2.7.7-18 C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\3346e84cfcf3a28f0662e0edf56eaa42\transformed\navigation-common-2.7.7\res
+com.fooddelivery.driver.app-jetified-emoji2-1.3.0-19 C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\368e37a9e7c67552b51541edc23ba561\transformed\jetified-emoji2-1.3.0\res
+com.fooddelivery.driver.app-jetified-play-services-maps-19.0.0-20 C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\3904189f5721b28505e3e2794bbd0e67\transformed\jetified-play-services-maps-19.0.0\res
+com.fooddelivery.driver.app-jetified-lifecycle-runtime-ktx-2.6.2-21 C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\3de17147c8db104e3da3bc09776d167a\transformed\jetified-lifecycle-runtime-ktx-2.6.2\res
+com.fooddelivery.driver.app-jetified-activity-ktx-1.8.0-22 C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\4485c4853dee7ddd94b3d0faba750b09\transformed\jetified-activity-ktx-1.8.0\res
+com.fooddelivery.driver.app-navigation-ui-2.7.7-23 C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\4dc558b1597cab65d09692c7f16c9256\transformed\navigation-ui-2.7.7\res
+com.fooddelivery.driver.app-jetified-customview-poolingcontainer-1.0.0-24 C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\5331f2a5bd2f37cbefdc02beb61db7cf\transformed\jetified-customview-poolingcontainer-1.0.0\res
+com.fooddelivery.driver.app-preference-1.2.1-25 C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\57db0974b7ee3d50507f7e7f96171d39\transformed\preference-1.2.1\res
+com.fooddelivery.driver.app-jetified-play-services-base-18.5.0-26 C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\5cbb3ec278a9c82f991fc579a3481198\transformed\jetified-play-services-base-18.5.0\res
+com.fooddelivery.driver.app-jetified-osmdroid-android-6.1.18-27 C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\6101362ab388ff9bb0d58ca4e1a449ab\transformed\jetified-osmdroid-android-6.1.18\res
+com.fooddelivery.driver.app-jetified-lifecycle-process-2.6.2-28 C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\619e02f535322f89f29023004f218d72\transformed\jetified-lifecycle-process-2.6.2\res
+com.fooddelivery.driver.app-material-1.12.0-29 C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\6c92f4b8a6a2926a96cb180797f71f47\transformed\material-1.12.0\res
+com.fooddelivery.driver.app-constraintlayout-2.1.4-30 C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\6de8ff5c8b464b7739c4d7de09641f71\transformed\constraintlayout-2.1.4\res
+com.fooddelivery.driver.app-jetified-profileinstaller-1.3.1-31 C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\87f9ef30aa066cc534842f8a9f313072\transformed\jetified-profileinstaller-1.3.1\res
+com.fooddelivery.driver.app-jetified-emoji2-views-helper-1.3.0-32 C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\88f48fae5dd5847960627d368cf049e8\transformed\jetified-emoji2-views-helper-1.3.0\res
+com.fooddelivery.driver.app-jetified-viewpager2-1.1.0-33 C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\93983a0643bfa96e3b380bab6341bd49\transformed\jetified-viewpager2-1.1.0\res
+com.fooddelivery.driver.app-transition-1.5.0-34 C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\95a7a4994fe1e8a7b0d3e3e1f6cf3e89\transformed\transition-1.5.0\res
+com.fooddelivery.driver.app-jetified-play-services-basement-18.4.0-35 C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\96a621fa47fe255a9728959964e0b419\transformed\jetified-play-services-basement-18.4.0\res
+com.fooddelivery.driver.app-lifecycle-livedata-2.6.2-36 C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\a12f12264fbcfff45ad40774847030bd\transformed\lifecycle-livedata-2.6.2\res
+com.fooddelivery.driver.app-core-runtime-2.2.0-37 C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\a724fc44ac490e464bdc43b92c1058fe\transformed\core-runtime-2.2.0\res
+com.fooddelivery.driver.app-jetified-lottie-6.5.2-38 C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\a764c14e14a279dabe8596fa4f770c59\transformed\jetified-lottie-6.5.2\res
+com.fooddelivery.driver.app-appcompat-1.7.0-39 C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\b2640089ccdc4fef245deb08e5489058\transformed\appcompat-1.7.0\res
+com.fooddelivery.driver.app-jetified-window-1.0.0-40 C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\bb3910e48065e6aa6fa92252f1171225\transformed\jetified-window-1.0.0\res
+com.fooddelivery.driver.app-navigation-fragment-2.7.7-41 C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\c5dee56107252671d695656ba21921b3\transformed\navigation-fragment-2.7.7\res
+com.fooddelivery.driver.app-jetified-appcompat-resources-1.7.0-42 C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\c9d81ea1579ff399da6ad6a559d6a009\transformed\jetified-appcompat-resources-1.7.0\res
+com.fooddelivery.driver.app-drawerlayout-1.1.1-43 C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\cc5e4e92dc8d55aeaba61403738c8e3d\transformed\drawerlayout-1.1.1\res
+com.fooddelivery.driver.app-lifecycle-livedata-core-2.6.2-44 C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\de2845ef166d8ad8ed8e94b580d84dff\transformed\lifecycle-livedata-core-2.6.2\res
+com.fooddelivery.driver.app-jetified-annotation-experimental-1.4.0-45 C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\e05c9bd748f76b8153d64ab68f066e4e\transformed\jetified-annotation-experimental-1.4.0\res
+com.fooddelivery.driver.app-lifecycle-runtime-2.6.2-46 C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\e67aefb4f90a15f4b499ae1d797db348\transformed\lifecycle-runtime-2.6.2\res
+com.fooddelivery.driver.app-jetified-activity-1.8.0-47 C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\e74dcde41fb503fab290de6215271332\transformed\jetified-activity-1.8.0\res
+com.fooddelivery.driver.app-lifecycle-viewmodel-2.6.2-48 C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\e7ac7f0c23a12638ac8cb43dbac6b2d7\transformed\lifecycle-viewmodel-2.6.2\res
+com.fooddelivery.driver.app-core-1.13.0-49 C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\e7e5e707163ef4d666c64ef7fe301c2c\transformed\core-1.13.0\res
+com.fooddelivery.driver.app-jetified-glide-4.16.0-50 C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\e94575a63518ce9bb0d4131e5ae2a844\transformed\jetified-glide-4.16.0\res
+com.fooddelivery.driver.app-jetified-savedstate-ktx-1.2.1-51 C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\ec4ba0ce77062092ab73a48f3ce415b7\transformed\jetified-savedstate-ktx-1.2.1\res
+com.fooddelivery.driver.app-swiperefreshlayout-1.1.0-52 C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\eef3be6c55c06b04728b8737a44194a9\transformed\swiperefreshlayout-1.1.0\res
+com.fooddelivery.driver.app-jetified-startup-runtime-1.1.1-53 C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\f35cff44b631abe6e89c1b3021a17ded\transformed\jetified-startup-runtime-1.1.1\res
+com.fooddelivery.driver.app-jetified-imagepicker-2.1-54 C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\f3de620cdbc2b046334b03693bd62170\transformed\jetified-imagepicker-2.1\res
+com.fooddelivery.driver.app-cardview-1.0.0-55 C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\f763a3f75b161f576e102de22be145be\transformed\cardview-1.0.0\res
+com.fooddelivery.driver.app-coordinatorlayout-1.1.0-56 C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\faf873c3afa23d591753075fe3e90b2f\transformed\coordinatorlayout-1.1.0\res
+com.fooddelivery.driver.app-jetified-lifecycle-viewmodel-savedstate-2.6.2-57 C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\fb9f05caa5c8fa39f682b9678956b8d9\transformed\jetified-lifecycle-viewmodel-savedstate-2.6.2\res

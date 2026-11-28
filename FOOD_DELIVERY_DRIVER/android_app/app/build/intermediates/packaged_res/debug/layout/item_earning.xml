@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:padding="12dp">
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tvEarningCode"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="#DH202401001"
+            android:textColor="@color/text_primary"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvEarningTime"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="26/11/2026 15:00"
+            android:textColor="@color/text_secondary"
+            android:textSize="12sp" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tvEarningAmount"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="+25.000đ"
+        android:textColor="@color/success"
+        android:textSize="15sp"
+        android:textStyle="bold" />
+</LinearLayout>

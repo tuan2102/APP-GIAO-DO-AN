@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Giao Hàng Nhanh - Tài Xế</string>
+    <string name="nav_home">Trang chủ</string>
+    <string name="nav_orders">Đơn hàng</string>
+    <string name="nav_map">Bản đồ</string>
+    <string name="nav_earnings">Thu nhập</string>
+    <string name="nav_profile">Cá nhân</string>
+</resources>

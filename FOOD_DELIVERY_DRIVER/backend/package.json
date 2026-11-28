@@ -1,0 +1,31 @@
+{
+  "name": "food-delivery-driver-backend",
+  "version": "1.0.0",
+  "description": "Backend API cho ứng dụng tài xế giao đồ ăn",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "seed:orders": "node scripts/seed_sample_orders.js",
+    "seed:orders:clear": "node scripts/seed_sample_orders.js --clear",
+    "test": "echo \"No tests yet\" && exit 0"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "express-validator": "^7.2.0",
+    "jsonwebtoken": "^9.0.2",
+    "multer": "^1.4.5-lts.1",
+    "mysql2": "^3.11.0",
+    "openai": "^4.65.0",
+    "uuid": "^10.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.7"
+  },
+  "keywords": ["food-delivery", "driver", "nodejs", "express", "mysql"],
+  "author": "Food Delivery Team",
+  "license": "MIT"
+}

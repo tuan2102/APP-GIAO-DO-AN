@@ -1,0 +1,680 @@
+-- Merging decision tree log ---
+meta-data#com.google.android.geo.API_KEY
+INJECTED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:47:9-49:47
+	android:value
+		INJECTED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml
+		ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:49:13-44
+	android:name
+		ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:48:13-58
+provider#androidx.core.content.FileProvider
+INJECTED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:112:9-120:20
+	android:grantUriPermissions
+		ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:116:13-47
+	android:authorities
+		INJECTED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml
+		ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:114:13-60
+	android:exported
+		ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:115:13-37
+	android:name
+		ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:113:13-62
+manifest
+ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:2:1-123:12
+INJECTED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:2:1-123:12
+INJECTED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:2:1-123:12
+INJECTED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:2:1-123:12
+MERGED from [androidx.databinding:viewbinding:8.2.2] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\3f0d238b1584be63458e3b1d34874fe3\transformed\jetified-viewbinding-8.2.2\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-common:2.7.7] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\3346e84cfcf3a28f0662e0edf56eaa42\transformed\navigation-common-2.7.7\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-runtime:2.7.7] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\09e6e0c377642d4f7381b905f56c846f\transformed\navigation-runtime-2.7.7\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-fragment:2.7.7] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\c5dee56107252671d695656ba21921b3\transformed\navigation-fragment-2.7.7\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-ui:2.7.7] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\4dc558b1597cab65d09692c7f16c9256\transformed\navigation-ui-2.7.7\AndroidManifest.xml:17:1-22:12
+MERGED from [com.google.android.material:material:1.12.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\6c92f4b8a6a2926a96cb180797f71f47\transformed\material-1.12.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\6de8ff5c8b464b7739c4d7de09641f71\transformed\constraintlayout-2.1.4\AndroidManifest.xml:2:1-11:12
+MERGED from [androidx.preference:preference:1.2.1] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\57db0974b7ee3d50507f7e7f96171d39\transformed\preference-1.2.1\AndroidManifest.xml:17:1-24:12
+MERGED from [com.github.dhaval2404:imagepicker:2.1] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\f3de620cdbc2b046334b03693bd62170\transformed\jetified-imagepicker-2.1\AndroidManifest.xml:2:1-42:12
+MERGED from [com.airbnb.android:lottie:6.5.2] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\a764c14e14a279dabe8596fa4f770c59\transformed\jetified-lottie-6.5.2\AndroidManifest.xml:2:1-9:12
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\c9d81ea1579ff399da6ad6a559d6a009\transformed\jetified-appcompat-resources-1.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.github.yalantis:ucrop:2.2.6] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\2ff423e5ffcde7f2d55308704ff9c1a2\transformed\jetified-ucrop-2.2.6\AndroidManifest.xml:2:1-11:12
+MERGED from [androidx.appcompat:appcompat:1.7.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\b2640089ccdc4fef245deb08e5489058\transformed\appcompat-1.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.1.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\eef3be6c55c06b04728b8737a44194a9\transformed\swiperefreshlayout-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.multidex:multidex:2.0.1] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\22b1b8bab55dfdfa4a5ffc2a52a810ed\transformed\multidex-2.0.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\f763a3f75b161f576e102de22be145be\transformed\cardview-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.viewpager2:viewpager2:1.1.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\93983a0643bfa96e3b380bab6341bd49\transformed\jetified-viewpager2-1.1.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.recyclerview:recyclerview:1.3.2] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\30e399566d5c4a688e2a41d6a221c47c\transformed\recyclerview-1.3.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\5331f2a5bd2f37cbefdc02beb61db7cf\transformed\jetified-customview-poolingcontainer-1.0.0\AndroidManifest.xml:17:1-23:12
+MERGED from [com.google.android.gms:play-services-maps:19.0.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\3904189f5721b28505e3e2794bbd0e67\transformed\jetified-play-services-maps-19.0.0\AndroidManifest.xml:17:1-44:12
+MERGED from [com.github.bumptech.glide:glide:4.16.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\e94575a63518ce9bb0d4131e5ae2a844\transformed\jetified-glide-4.16.0\AndroidManifest.xml:2:1-9:12
+MERGED from [com.google.android.gms:play-services-location:21.3.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\8ecfb7a7b4ccfd47a2f44e5d03f2bf31\transformed\jetified-play-services-location-21.3.0\AndroidManifest.xml:2:1-8:12
+MERGED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\5cbb3ec278a9c82f991fc579a3481198\transformed\jetified-play-services-base-18.5.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\c5ad133984889ccff996f4514fc071eb\transformed\jetified-play-services-tasks-18.2.0\AndroidManifest.xml:2:1-5:12
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\96a621fa47fe255a9728959964e0b419\transformed\jetified-play-services-basement-18.4.0\AndroidManifest.xml:2:1-9:12
+MERGED from [androidx.fragment:fragment:1.6.2] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\23de342a788f60469fcd2477b382b096\transformed\fragment-1.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.fragment:fragment-ktx:1.6.2] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\3002acd194da895f53dc6ad4faed5f28\transformed\jetified-fragment-ktx-1.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.activity:activity-ktx:1.8.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\4485c4853dee7ddd94b3d0faba750b09\transformed\jetified-activity-ktx-1.8.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity:1.8.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\e74dcde41fb503fab290de6215271332\transformed\jetified-activity-1.8.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\88f48fae5dd5847960627d368cf049e8\transformed\jetified-emoji2-views-helper-1.3.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\368e37a9e7c67552b51541edc23ba561\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\ec4ba0ce77062092ab73a48f3ce415b7\transformed\jetified-savedstate-ktx-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\149b867ec9efc731e95f98cc5a3fe8af\transformed\jetified-savedstate-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.6.2] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\3de17147c8db104e3da3bc09776d167a\transformed\jetified-lifecycle-runtime-ktx-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.6.2] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\0fdfc55249099afff678e7b34d6a82e4\transformed\jetified-lifecycle-viewmodel-ktx-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.6.2] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\17b977809c0a5a50560fba07584cad0a\transformed\jetified-lifecycle-livedata-core-ktx-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\619e02f535322f89f29023004f218d72\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\de2845ef166d8ad8ed8e94b580d84dff\transformed\lifecycle-livedata-core-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\fb9f05caa5c8fa39f682b9678956b8d9\transformed\jetified-lifecycle-viewmodel-savedstate-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core-ktx:1.13.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\26a74f8e905ad5461fa6f837d3dfbc62\transformed\jetified-core-ktx-1.13.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\cc5e4e92dc8d55aeaba61403738c8e3d\transformed\drawerlayout-1.1.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\faf873c3afa23d591753075fe3e90b2f\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.2.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\28ddf57aa3d45da8bb749dd929c60436\transformed\slidingpanelayout-1.2.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.transition:transition:1.5.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\95a7a4994fe1e8a7b0d3e3e1f6cf3e89\transformed\transition-1.5.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\f7e1af6add48ca982a25b10b7150383b\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\4a8506aeb73edb6c34153edbf6300748\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\31297a490a0bda96c74dbef69dc80118\transformed\vectordrawable-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\a401dd1180cf87ca28ba5bc08b3b54e4\transformed\viewpager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\b06b8f1c3e428278b966410ca449b919\transformed\customview-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\053c86d63a4626c927abef962732bf59\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.window:window:1.0.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\bb3910e48065e6aa6fa92252f1171225\transformed\jetified-window-1.0.0\AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\58aa6e2a7854b9750a6d18739986a3c3\transformed\loader-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core:1.13.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\e7e5e707163ef4d666c64ef7fe301c2c\transformed\core-1.13.0\AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\e67aefb4f90a15f4b499ae1d797db348\transformed\lifecycle-runtime-2.6.2\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\a12f12264fbcfff45ad40774847030bd\transformed\lifecycle-livedata-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\e7ac7f0c23a12638ac8cb43dbac6b2d7\transformed\lifecycle-viewmodel-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [com.auth0.android:jwtdecode:2.0.2] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\b5494048744607b9c5efc7e29c36b6ae\transformed\jetified-jwtdecode-2.0.2\AndroidManifest.xml:2:1-11:12
+MERGED from [org.osmdroid:osmdroid-android:6.1.18] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\6101362ab388ff9bb0d58ca4e1a449ab\transformed\jetified-osmdroid-android-6.1.18\AndroidManifest.xml:2:1-27:12
+MERGED from [com.github.PhilJay:MPAndroidChart:v3.1.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\1011d07fcafed650a883a07b422247c8\transformed\jetified-MPAndroidChart-v3.1.0\AndroidManifest.xml:2:1-20:12
+MERGED from [de.hdodenhof:circleimageview:3.1.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\166075b14a8067dcc5f4d63b82bd8289\transformed\jetified-circleimageview-3.1.0\AndroidManifest.xml:2:1-11:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\33d2a1e355df6f55330830f3d7f8c56c\transformed\cursoradapter-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\87f9ef30aa066cc534842f8a9f313072\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\d94ad4c0dd8808fa39765e198c93a1ae\transformed\interpolator-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\eac116e1df392674b786c08c7f40ceb8\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:17:1-27:12
+MERGED from [com.github.bumptech.glide:gifdecoder:4.16.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\d85c99cb4a237526c04ded5721903f6d\transformed\jetified-gifdecoder-4.16.0\AndroidManifest.xml:2:1-9:12
+MERGED from [androidx.exifinterface:exifinterface:1.3.6] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\baef44d110e2cf3da3f44cac15fa256d\transformed\exifinterface-1.3.6\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\f35cff44b631abe6e89c1b3021a17ded\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\850eb52b524f7dd541d5bdd1257dd60c\transformed\jetified-tracing-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.documentfile:documentfile:1.0.1] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\1833e4e4c150431ebe8f3ed075f16fae\transformed\documentfile-1.0.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\a724fc44ac490e464bdc43b92c1058fe\transformed\core-runtime-2.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\ac27c62b505ab8fedbf2d6ecb91ee7c0\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\7a0e6e483a2da0134b526f885b009921\transformed\print-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\e05c9bd748f76b8153d64ab68f066e4e\transformed\jetified-annotation-experimental-1.4.0\AndroidManifest.xml:2:1-7:12
+	package
+		INJECTED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml
+	xmlns:tools
+		ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:3:5-51
+	android:versionCode
+		INJECTED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:2:11-69
+uses-permission#android.permission.INTERNET
+ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:6:5-67
+MERGED from [com.google.android.gms:play-services-maps:19.0.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\3904189f5721b28505e3e2794bbd0e67\transformed\jetified-play-services-maps-19.0.0\AndroidManifest.xml:24:5-67
+MERGED from [com.google.android.gms:play-services-maps:19.0.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\3904189f5721b28505e3e2794bbd0e67\transformed\jetified-play-services-maps-19.0.0\AndroidManifest.xml:24:5-67
+	android:name
+		ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:6:22-64
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:7:5-79
+MERGED from [com.google.android.gms:play-services-maps:19.0.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\3904189f5721b28505e3e2794bbd0e67\transformed\jetified-play-services-maps-19.0.0\AndroidManifest.xml:23:5-79
+MERGED from [com.google.android.gms:play-services-maps:19.0.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\3904189f5721b28505e3e2794bbd0e67\transformed\jetified-play-services-maps-19.0.0\AndroidManifest.xml:23:5-79
+	android:name
+		ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:7:22-76
+uses-permission#android.permission.ACCESS_FINE_LOCATION
+ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:10:5-79
+	android:name
+		ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:10:22-76
+uses-permission#android.permission.ACCESS_COARSE_LOCATION
+ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:11:5-81
+	android:name
+		ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:11:22-78
+uses-permission#android.permission.ACCESS_BACKGROUND_LOCATION
+ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:12:5-85
+	android:name
+		ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:12:22-82
+uses-permission#android.permission.CAMERA
+ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:15:5-65
+	android:name
+		ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:15:22-62
+uses-permission#android.permission.READ_EXTERNAL_STORAGE
+ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:16:5-17:38
+	android:maxSdkVersion
+		ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:17:9-35
+	android:name
+		ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:16:22-77
+uses-permission#android.permission.WRITE_EXTERNAL_STORAGE
+ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:18:5-20:40
+	android:maxSdkVersion
+		ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:19:9-35
+	tools:ignore
+		ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:20:9-37
+	android:name
+		ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:18:22-78
+uses-permission#android.permission.READ_MEDIA_IMAGES
+ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:21:5-76
+	android:name
+		ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:21:22-73
+uses-permission#android.permission.CALL_PHONE
+ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:24:5-69
+	android:name
+		ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:24:22-66
+uses-permission#android.permission.POST_NOTIFICATIONS
+ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:27:5-77
+	android:name
+		ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:27:22-74
+uses-permission#android.permission.VIBRATE
+ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:28:5-66
+	android:name
+		ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:28:22-63
+uses-feature#android.hardware.camera
+ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:31:5-85
+	android:required
+		ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:31:58-82
+	android:name
+		ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:31:19-57
+uses-feature#android.hardware.location.gps
+ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:32:5-91
+MERGED from [org.osmdroid:osmdroid-android:6.1.18] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\6101362ab388ff9bb0d58ca4e1a449ab\transformed\jetified-osmdroid-android-6.1.18\AndroidManifest.xml:17:5-19:36
+MERGED from [org.osmdroid:osmdroid-android:6.1.18] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\6101362ab388ff9bb0d58ca4e1a449ab\transformed\jetified-osmdroid-android-6.1.18\AndroidManifest.xml:17:5-19:36
+	android:required
+		ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:32:64-88
+	android:name
+		ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:32:19-63
+application
+ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:34:5-122:19
+INJECTED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:34:5-122:19
+MERGED from [com.google.android.material:material:1.12.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\6c92f4b8a6a2926a96cb180797f71f47\transformed\material-1.12.0\AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.material:material:1.12.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\6c92f4b8a6a2926a96cb180797f71f47\transformed\material-1.12.0\AndroidManifest.xml:22:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\6de8ff5c8b464b7739c4d7de09641f71\transformed\constraintlayout-2.1.4\AndroidManifest.xml:9:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\6de8ff5c8b464b7739c4d7de09641f71\transformed\constraintlayout-2.1.4\AndroidManifest.xml:9:5-20
+MERGED from [com.github.dhaval2404:imagepicker:2.1] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\f3de620cdbc2b046334b03693bd62170\transformed\jetified-imagepicker-2.1\AndroidManifest.xml:21:5-40:19
+MERGED from [com.github.dhaval2404:imagepicker:2.1] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\f3de620cdbc2b046334b03693bd62170\transformed\jetified-imagepicker-2.1\AndroidManifest.xml:21:5-40:19
+MERGED from [com.airbnb.android:lottie:6.5.2] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\a764c14e14a279dabe8596fa4f770c59\transformed\jetified-lottie-6.5.2\AndroidManifest.xml:7:5-20
+MERGED from [com.airbnb.android:lottie:6.5.2] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\a764c14e14a279dabe8596fa4f770c59\transformed\jetified-lottie-6.5.2\AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-maps:19.0.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\3904189f5721b28505e3e2794bbd0e67\transformed\jetified-play-services-maps-19.0.0\AndroidManifest.xml:36:5-42:19
+MERGED from [com.google.android.gms:play-services-maps:19.0.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\3904189f5721b28505e3e2794bbd0e67\transformed\jetified-play-services-maps-19.0.0\AndroidManifest.xml:36:5-42:19
+MERGED from [com.google.android.gms:play-services-location:21.3.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\8ecfb7a7b4ccfd47a2f44e5d03f2bf31\transformed\jetified-play-services-location-21.3.0\AndroidManifest.xml:6:5-20
+MERGED from [com.google.android.gms:play-services-location:21.3.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\8ecfb7a7b4ccfd47a2f44e5d03f2bf31\transformed\jetified-play-services-location-21.3.0\AndroidManifest.xml:6:5-20
+MERGED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\5cbb3ec278a9c82f991fc579a3481198\transformed\jetified-play-services-base-18.5.0\AndroidManifest.xml:4:5-6:19
+MERGED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\5cbb3ec278a9c82f991fc579a3481198\transformed\jetified-play-services-base-18.5.0\AndroidManifest.xml:4:5-6:19
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\c5ad133984889ccff996f4514fc071eb\transformed\jetified-play-services-tasks-18.2.0\AndroidManifest.xml:4:5-20
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\c5ad133984889ccff996f4514fc071eb\transformed\jetified-play-services-tasks-18.2.0\AndroidManifest.xml:4:5-20
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\96a621fa47fe255a9728959964e0b419\transformed\jetified-play-services-basement-18.4.0\AndroidManifest.xml:5:5-7:19
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\96a621fa47fe255a9728959964e0b419\transformed\jetified-play-services-basement-18.4.0\AndroidManifest.xml:5:5-7:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\368e37a9e7c67552b51541edc23ba561\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\368e37a9e7c67552b51541edc23ba561\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\619e02f535322f89f29023004f218d72\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\619e02f535322f89f29023004f218d72\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.window:window:1.0.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\bb3910e48065e6aa6fa92252f1171225\transformed\jetified-window-1.0.0\AndroidManifest.xml:24:5-31:19
+MERGED from [androidx.window:window:1.0.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\bb3910e48065e6aa6fa92252f1171225\transformed\jetified-window-1.0.0\AndroidManifest.xml:24:5-31:19
+MERGED from [androidx.core:core:1.13.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\e7e5e707163ef4d666c64ef7fe301c2c\transformed\core-1.13.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.13.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\e7e5e707163ef4d666c64ef7fe301c2c\transformed\core-1.13.0\AndroidManifest.xml:28:5-89
+MERGED from [de.hdodenhof:circleimageview:3.1.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\166075b14a8067dcc5f4d63b82bd8289\transformed\jetified-circleimageview-3.1.0\AndroidManifest.xml:9:5-20
+MERGED from [de.hdodenhof:circleimageview:3.1.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\166075b14a8067dcc5f4d63b82bd8289\transformed\jetified-circleimageview-3.1.0\AndroidManifest.xml:9:5-20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\87f9ef30aa066cc534842f8a9f313072\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\87f9ef30aa066cc534842f8a9f313072\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\eac116e1df392674b786c08c7f40ceb8\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\eac116e1df392674b786c08c7f40ceb8\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\f35cff44b631abe6e89c1b3021a17ded\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\f35cff44b631abe6e89c1b3021a17ded\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+	android:extractNativeLibs
+		INJECTED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.13.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\e7e5e707163ef4d666c64ef7fe301c2c\transformed\core-1.13.0\AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:41:9-35
+	android:label
+		ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:39:9-41
+	android:fullBackupContent
+		ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:37:9-54
+	android:roundIcon
+		ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:40:9-54
+	tools:targetApi
+		ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:44:9-29
+	android:icon
+		ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:38:9-43
+	android:allowBackup
+		ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:35:9-35
+	android:theme
+		ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:42:9-56
+	android:dataExtractionRules
+		ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:36:9-65
+	android:usesCleartextTraffic
+		ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:43:9-44
+activity#com.fooddelivery.driver.activities.SplashActivity
+ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:52:9-60:20
+	android:exported
+		ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:54:13-36
+	android:theme
+		ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:55:13-67
+	android:name
+		ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:53:13-54
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:56:13-59:29
+action#android.intent.action.MAIN
+ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:57:17-69
+	android:name
+		ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:57:25-66
+category#android.intent.category.LAUNCHER
+ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:58:17-77
+	android:name
+		ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:58:27-74
+activity#com.fooddelivery.driver.activities.LoginActivity
+ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:63:9-66:58
+	android:windowSoftInputMode
+		ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:66:13-55
+	android:exported
+		ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:65:13-37
+	android:name
+		ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:64:13-53
+activity#com.fooddelivery.driver.activities.RegisterActivity
+ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:69:9-72:58
+	android:windowSoftInputMode
+		ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:72:13-55
+	android:exported
+		ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:71:13-37
+	android:name
+		ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:70:13-56
+activity#com.fooddelivery.driver.activities.MainActivity
+ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:75:9-77:40
+	android:exported
+		ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:77:13-37
+	android:name
+		ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:76:13-52
+activity#com.fooddelivery.driver.activities.OrderDetailActivity
+ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:80:9-82:40
+	android:exported
+		ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:82:13-37
+	android:name
+		ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:81:13-59
+activity#com.fooddelivery.driver.activities.DeliveryConfirmActivity
+ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:85:9-87:40
+	android:exported
+		ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:87:13-37
+	android:name
+		ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:86:13-63
+activity#com.fooddelivery.driver.activities.ChatActivity
+ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:90:9-93:58
+	android:windowSoftInputMode
+		ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:93:13-55
+	android:exported
+		ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:92:13-37
+	android:name
+		ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:91:13-52
+activity#com.fooddelivery.driver.activities.MapActivity
+ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:96:9-98:40
+	android:exported
+		ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:98:13-37
+	android:name
+		ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:97:13-51
+activity#com.fooddelivery.driver.activities.EditProfileActivity
+ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:101:9-104:58
+	android:windowSoftInputMode
+		ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:104:13-55
+	android:exported
+		ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:103:13-37
+	android:name
+		ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:102:13-59
+activity#com.fooddelivery.driver.activities.NotificationsActivity
+ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:107:9-109:40
+	android:exported
+		ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:109:13-37
+	android:name
+		ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:108:13-61
+meta-data#android.support.FILE_PROVIDER_PATHS
+ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:117:13-119:54
+	android:resource
+		ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:119:17-51
+	android:name
+		ADDED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml:118:17-67
+uses-sdk
+INJECTED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml
+INJECTED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml
+MERGED from [androidx.databinding:viewbinding:8.2.2] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\3f0d238b1584be63458e3b1d34874fe3\transformed\jetified-viewbinding-8.2.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.databinding:viewbinding:8.2.2] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\3f0d238b1584be63458e3b1d34874fe3\transformed\jetified-viewbinding-8.2.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-common:2.7.7] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\3346e84cfcf3a28f0662e0edf56eaa42\transformed\navigation-common-2.7.7\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common:2.7.7] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\3346e84cfcf3a28f0662e0edf56eaa42\transformed\navigation-common-2.7.7\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.7.7] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\09e6e0c377642d4f7381b905f56c846f\transformed\navigation-runtime-2.7.7\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.7.7] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\09e6e0c377642d4f7381b905f56c846f\transformed\navigation-runtime-2.7.7\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-fragment:2.7.7] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\c5dee56107252671d695656ba21921b3\transformed\navigation-fragment-2.7.7\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-fragment:2.7.7] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\c5dee56107252671d695656ba21921b3\transformed\navigation-fragment-2.7.7\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-ui:2.7.7] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\4dc558b1597cab65d09692c7f16c9256\transformed\navigation-ui-2.7.7\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-ui:2.7.7] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\4dc558b1597cab65d09692c7f16c9256\transformed\navigation-ui-2.7.7\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.12.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\6c92f4b8a6a2926a96cb180797f71f47\transformed\material-1.12.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.12.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\6c92f4b8a6a2926a96cb180797f71f47\transformed\material-1.12.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\6de8ff5c8b464b7739c4d7de09641f71\transformed\constraintlayout-2.1.4\AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\6de8ff5c8b464b7739c4d7de09641f71\transformed\constraintlayout-2.1.4\AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.preference:preference:1.2.1] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\57db0974b7ee3d50507f7e7f96171d39\transformed\preference-1.2.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.preference:preference:1.2.1] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\57db0974b7ee3d50507f7e7f96171d39\transformed\preference-1.2.1\AndroidManifest.xml:20:5-22:41
+MERGED from [com.github.dhaval2404:imagepicker:2.1] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\f3de620cdbc2b046334b03693bd62170\transformed\jetified-imagepicker-2.1\AndroidManifest.xml:5:5-7:41
+MERGED from [com.github.dhaval2404:imagepicker:2.1] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\f3de620cdbc2b046334b03693bd62170\transformed\jetified-imagepicker-2.1\AndroidManifest.xml:5:5-7:41
+MERGED from [com.airbnb.android:lottie:6.5.2] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\a764c14e14a279dabe8596fa4f770c59\transformed\jetified-lottie-6.5.2\AndroidManifest.xml:5:5-44
+MERGED from [com.airbnb.android:lottie:6.5.2] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\a764c14e14a279dabe8596fa4f770c59\transformed\jetified-lottie-6.5.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\c9d81ea1579ff399da6ad6a559d6a009\transformed\jetified-appcompat-resources-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\c9d81ea1579ff399da6ad6a559d6a009\transformed\jetified-appcompat-resources-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [com.github.yalantis:ucrop:2.2.6] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\2ff423e5ffcde7f2d55308704ff9c1a2\transformed\jetified-ucrop-2.2.6\AndroidManifest.xml:7:5-9:41
+MERGED from [com.github.yalantis:ucrop:2.2.6] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\2ff423e5ffcde7f2d55308704ff9c1a2\transformed\jetified-ucrop-2.2.6\AndroidManifest.xml:7:5-9:41
+MERGED from [androidx.appcompat:appcompat:1.7.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\b2640089ccdc4fef245deb08e5489058\transformed\appcompat-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\b2640089ccdc4fef245deb08e5489058\transformed\appcompat-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.1.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\eef3be6c55c06b04728b8737a44194a9\transformed\swiperefreshlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.1.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\eef3be6c55c06b04728b8737a44194a9\transformed\swiperefreshlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.multidex:multidex:2.0.1] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\22b1b8bab55dfdfa4a5ffc2a52a810ed\transformed\multidex-2.0.1\AndroidManifest.xml:20:5-43
+MERGED from [androidx.multidex:multidex:2.0.1] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\22b1b8bab55dfdfa4a5ffc2a52a810ed\transformed\multidex-2.0.1\AndroidManifest.xml:20:5-43
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\f763a3f75b161f576e102de22be145be\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\f763a3f75b161f576e102de22be145be\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.1.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\93983a0643bfa96e3b380bab6341bd49\transformed\jetified-viewpager2-1.1.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.1.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\93983a0643bfa96e3b380bab6341bd49\transformed\jetified-viewpager2-1.1.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.3.2] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\30e399566d5c4a688e2a41d6a221c47c\transformed\recyclerview-1.3.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.3.2] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\30e399566d5c4a688e2a41d6a221c47c\transformed\recyclerview-1.3.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\5331f2a5bd2f37cbefdc02beb61db7cf\transformed\jetified-customview-poolingcontainer-1.0.0\AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\5331f2a5bd2f37cbefdc02beb61db7cf\transformed\jetified-customview-poolingcontainer-1.0.0\AndroidManifest.xml:20:5-21:38
+MERGED from [com.google.android.gms:play-services-maps:19.0.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\3904189f5721b28505e3e2794bbd0e67\transformed\jetified-play-services-maps-19.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-maps:19.0.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\3904189f5721b28505e3e2794bbd0e67\transformed\jetified-play-services-maps-19.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.github.bumptech.glide:glide:4.16.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\e94575a63518ce9bb0d4131e5ae2a844\transformed\jetified-glide-4.16.0\AndroidManifest.xml:5:5-7:41
+MERGED from [com.github.bumptech.glide:glide:4.16.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\e94575a63518ce9bb0d4131e5ae2a844\transformed\jetified-glide-4.16.0\AndroidManifest.xml:5:5-7:41
+MERGED from [com.google.android.gms:play-services-location:21.3.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\8ecfb7a7b4ccfd47a2f44e5d03f2bf31\transformed\jetified-play-services-location-21.3.0\AndroidManifest.xml:4:5-44
+MERGED from [com.google.android.gms:play-services-location:21.3.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\8ecfb7a7b4ccfd47a2f44e5d03f2bf31\transformed\jetified-play-services-location-21.3.0\AndroidManifest.xml:4:5-44
+MERGED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\5cbb3ec278a9c82f991fc579a3481198\transformed\jetified-play-services-base-18.5.0\AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\5cbb3ec278a9c82f991fc579a3481198\transformed\jetified-play-services-base-18.5.0\AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\c5ad133984889ccff996f4514fc071eb\transformed\jetified-play-services-tasks-18.2.0\AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\c5ad133984889ccff996f4514fc071eb\transformed\jetified-play-services-tasks-18.2.0\AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\96a621fa47fe255a9728959964e0b419\transformed\jetified-play-services-basement-18.4.0\AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\96a621fa47fe255a9728959964e0b419\transformed\jetified-play-services-basement-18.4.0\AndroidManifest.xml:3:5-44
+MERGED from [androidx.fragment:fragment:1.6.2] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\23de342a788f60469fcd2477b382b096\transformed\fragment-1.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.fragment:fragment:1.6.2] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\23de342a788f60469fcd2477b382b096\transformed\fragment-1.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.fragment:fragment-ktx:1.6.2] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\3002acd194da895f53dc6ad4faed5f28\transformed\jetified-fragment-ktx-1.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.fragment:fragment-ktx:1.6.2] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\3002acd194da895f53dc6ad4faed5f28\transformed\jetified-fragment-ktx-1.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity-ktx:1.8.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\4485c4853dee7ddd94b3d0faba750b09\transformed\jetified-activity-ktx-1.8.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.8.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\4485c4853dee7ddd94b3d0faba750b09\transformed\jetified-activity-ktx-1.8.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity:1.8.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\e74dcde41fb503fab290de6215271332\transformed\jetified-activity-1.8.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.8.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\e74dcde41fb503fab290de6215271332\transformed\jetified-activity-1.8.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\88f48fae5dd5847960627d368cf049e8\transformed\jetified-emoji2-views-helper-1.3.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\88f48fae5dd5847960627d368cf049e8\transformed\jetified-emoji2-views-helper-1.3.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\368e37a9e7c67552b51541edc23ba561\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\368e37a9e7c67552b51541edc23ba561\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\ec4ba0ce77062092ab73a48f3ce415b7\transformed\jetified-savedstate-ktx-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\ec4ba0ce77062092ab73a48f3ce415b7\transformed\jetified-savedstate-ktx-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\149b867ec9efc731e95f98cc5a3fe8af\transformed\jetified-savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\149b867ec9efc731e95f98cc5a3fe8af\transformed\jetified-savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.6.2] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\3de17147c8db104e3da3bc09776d167a\transformed\jetified-lifecycle-runtime-ktx-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.6.2] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\3de17147c8db104e3da3bc09776d167a\transformed\jetified-lifecycle-runtime-ktx-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.6.2] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\0fdfc55249099afff678e7b34d6a82e4\transformed\jetified-lifecycle-viewmodel-ktx-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.6.2] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\0fdfc55249099afff678e7b34d6a82e4\transformed\jetified-lifecycle-viewmodel-ktx-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.6.2] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\17b977809c0a5a50560fba07584cad0a\transformed\jetified-lifecycle-livedata-core-ktx-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.6.2] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\17b977809c0a5a50560fba07584cad0a\transformed\jetified-lifecycle-livedata-core-ktx-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\619e02f535322f89f29023004f218d72\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\619e02f535322f89f29023004f218d72\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\de2845ef166d8ad8ed8e94b580d84dff\transformed\lifecycle-livedata-core-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\de2845ef166d8ad8ed8e94b580d84dff\transformed\lifecycle-livedata-core-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\fb9f05caa5c8fa39f682b9678956b8d9\transformed\jetified-lifecycle-viewmodel-savedstate-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\fb9f05caa5c8fa39f682b9678956b8d9\transformed\jetified-lifecycle-viewmodel-savedstate-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-ktx:1.13.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\26a74f8e905ad5461fa6f837d3dfbc62\transformed\jetified-core-ktx-1.13.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.13.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\26a74f8e905ad5461fa6f837d3dfbc62\transformed\jetified-core-ktx-1.13.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\cc5e4e92dc8d55aeaba61403738c8e3d\transformed\drawerlayout-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\cc5e4e92dc8d55aeaba61403738c8e3d\transformed\drawerlayout-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\faf873c3afa23d591753075fe3e90b2f\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\faf873c3afa23d591753075fe3e90b2f\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.2.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\28ddf57aa3d45da8bb749dd929c60436\transformed\slidingpanelayout-1.2.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.2.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\28ddf57aa3d45da8bb749dd929c60436\transformed\slidingpanelayout-1.2.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.5.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\95a7a4994fe1e8a7b0d3e3e1f6cf3e89\transformed\transition-1.5.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.transition:transition:1.5.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\95a7a4994fe1e8a7b0d3e3e1f6cf3e89\transformed\transition-1.5.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\f7e1af6add48ca982a25b10b7150383b\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\f7e1af6add48ca982a25b10b7150383b\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\4a8506aeb73edb6c34153edbf6300748\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\4a8506aeb73edb6c34153edbf6300748\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\31297a490a0bda96c74dbef69dc80118\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\31297a490a0bda96c74dbef69dc80118\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\a401dd1180cf87ca28ba5bc08b3b54e4\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\a401dd1180cf87ca28ba5bc08b3b54e4\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\b06b8f1c3e428278b966410ca449b919\transformed\customview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\b06b8f1c3e428278b966410ca449b919\transformed\customview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\053c86d63a4626c927abef962732bf59\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\053c86d63a4626c927abef962732bf59\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.window:window:1.0.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\bb3910e48065e6aa6fa92252f1171225\transformed\jetified-window-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.window:window:1.0.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\bb3910e48065e6aa6fa92252f1171225\transformed\jetified-window-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\58aa6e2a7854b9750a6d18739986a3c3\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\58aa6e2a7854b9750a6d18739986a3c3\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.13.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\e7e5e707163ef4d666c64ef7fe301c2c\transformed\core-1.13.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.13.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\e7e5e707163ef4d666c64ef7fe301c2c\transformed\core-1.13.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\e67aefb4f90a15f4b499ae1d797db348\transformed\lifecycle-runtime-2.6.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\e67aefb4f90a15f4b499ae1d797db348\transformed\lifecycle-runtime-2.6.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\a12f12264fbcfff45ad40774847030bd\transformed\lifecycle-livedata-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\a12f12264fbcfff45ad40774847030bd\transformed\lifecycle-livedata-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\e7ac7f0c23a12638ac8cb43dbac6b2d7\transformed\lifecycle-viewmodel-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\e7ac7f0c23a12638ac8cb43dbac6b2d7\transformed\lifecycle-viewmodel-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [com.auth0.android:jwtdecode:2.0.2] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\b5494048744607b9c5efc7e29c36b6ae\transformed\jetified-jwtdecode-2.0.2\AndroidManifest.xml:7:5-9:41
+MERGED from [com.auth0.android:jwtdecode:2.0.2] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\b5494048744607b9c5efc7e29c36b6ae\transformed\jetified-jwtdecode-2.0.2\AndroidManifest.xml:7:5-9:41
+MERGED from [org.osmdroid:osmdroid-android:6.1.18] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\6101362ab388ff9bb0d58ca4e1a449ab\transformed\jetified-osmdroid-android-6.1.18\AndroidManifest.xml:5:5-7:41
+MERGED from [org.osmdroid:osmdroid-android:6.1.18] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\6101362ab388ff9bb0d58ca4e1a449ab\transformed\jetified-osmdroid-android-6.1.18\AndroidManifest.xml:5:5-7:41
+MERGED from [com.github.PhilJay:MPAndroidChart:v3.1.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\1011d07fcafed650a883a07b422247c8\transformed\jetified-MPAndroidChart-v3.1.0\AndroidManifest.xml:16:5-18:41
+MERGED from [com.github.PhilJay:MPAndroidChart:v3.1.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\1011d07fcafed650a883a07b422247c8\transformed\jetified-MPAndroidChart-v3.1.0\AndroidManifest.xml:16:5-18:41
+MERGED from [de.hdodenhof:circleimageview:3.1.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\166075b14a8067dcc5f4d63b82bd8289\transformed\jetified-circleimageview-3.1.0\AndroidManifest.xml:5:5-7:41
+MERGED from [de.hdodenhof:circleimageview:3.1.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\166075b14a8067dcc5f4d63b82bd8289\transformed\jetified-circleimageview-3.1.0\AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\33d2a1e355df6f55330830f3d7f8c56c\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\33d2a1e355df6f55330830f3d7f8c56c\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\87f9ef30aa066cc534842f8a9f313072\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\87f9ef30aa066cc534842f8a9f313072\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\d94ad4c0dd8808fa39765e198c93a1ae\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\d94ad4c0dd8808fa39765e198c93a1ae\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\eac116e1df392674b786c08c7f40ceb8\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\eac116e1df392674b786c08c7f40ceb8\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [com.github.bumptech.glide:gifdecoder:4.16.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\d85c99cb4a237526c04ded5721903f6d\transformed\jetified-gifdecoder-4.16.0\AndroidManifest.xml:5:5-7:41
+MERGED from [com.github.bumptech.glide:gifdecoder:4.16.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\d85c99cb4a237526c04ded5721903f6d\transformed\jetified-gifdecoder-4.16.0\AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.exifinterface:exifinterface:1.3.6] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\baef44d110e2cf3da3f44cac15fa256d\transformed\exifinterface-1.3.6\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.exifinterface:exifinterface:1.3.6] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\baef44d110e2cf3da3f44cac15fa256d\transformed\exifinterface-1.3.6\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\f35cff44b631abe6e89c1b3021a17ded\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\f35cff44b631abe6e89c1b3021a17ded\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\850eb52b524f7dd541d5bdd1257dd60c\transformed\jetified-tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\850eb52b524f7dd541d5bdd1257dd60c\transformed\jetified-tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.documentfile:documentfile:1.0.1] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\1833e4e4c150431ebe8f3ed075f16fae\transformed\documentfile-1.0.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.1] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\1833e4e4c150431ebe8f3ed075f16fae\transformed\documentfile-1.0.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\a724fc44ac490e464bdc43b92c1058fe\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\a724fc44ac490e464bdc43b92c1058fe\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\ac27c62b505ab8fedbf2d6ecb91ee7c0\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\ac27c62b505ab8fedbf2d6ecb91ee7c0\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\7a0e6e483a2da0134b526f885b009921\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\7a0e6e483a2da0134b526f885b009921\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\e05c9bd748f76b8153d64ab68f066e4e\transformed\jetified-annotation-experimental-1.4.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\e05c9bd748f76b8153d64ab68f066e4e\transformed\jetified-annotation-experimental-1.4.0\AndroidManifest.xml:5:5-44
+	android:targetSdkVersion
+		INJECTED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from C:\App giao do an\FOOD_DELIVERY_DRIVER\android_app\app\src\main\AndroidManifest.xml
+queries
+ADDED from [com.github.dhaval2404:imagepicker:2.1] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\f3de620cdbc2b046334b03693bd62170\transformed\jetified-imagepicker-2.1\AndroidManifest.xml:9:5-19:15
+MERGED from [com.google.android.gms:play-services-maps:19.0.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\3904189f5721b28505e3e2794bbd0e67\transformed\jetified-play-services-maps-19.0.0\AndroidManifest.xml:30:5-34:15
+MERGED from [com.google.android.gms:play-services-maps:19.0.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\3904189f5721b28505e3e2794bbd0e67\transformed\jetified-play-services-maps-19.0.0\AndroidManifest.xml:30:5-34:15
+intent#action:name:android.media.action.IMAGE_CAPTURE
+ADDED from [com.github.dhaval2404:imagepicker:2.1] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\f3de620cdbc2b046334b03693bd62170\transformed\jetified-imagepicker-2.1\AndroidManifest.xml:12:9-14:18
+action#android.media.action.IMAGE_CAPTURE
+ADDED from [com.github.dhaval2404:imagepicker:2.1] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\f3de620cdbc2b046334b03693bd62170\transformed\jetified-imagepicker-2.1\AndroidManifest.xml:13:13-73
+	android:name
+		ADDED from [com.github.dhaval2404:imagepicker:2.1] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\f3de620cdbc2b046334b03693bd62170\transformed\jetified-imagepicker-2.1\AndroidManifest.xml:13:21-70
+intent#action:name:android.intent.action.OPEN_DOCUMENT_TREE
+ADDED from [com.github.dhaval2404:imagepicker:2.1] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\f3de620cdbc2b046334b03693bd62170\transformed\jetified-imagepicker-2.1\AndroidManifest.xml:16:9-18:18
+action#android.intent.action.OPEN_DOCUMENT_TREE
+ADDED from [com.github.dhaval2404:imagepicker:2.1] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\f3de620cdbc2b046334b03693bd62170\transformed\jetified-imagepicker-2.1\AndroidManifest.xml:17:13-79
+	android:name
+		ADDED from [com.github.dhaval2404:imagepicker:2.1] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\f3de620cdbc2b046334b03693bd62170\transformed\jetified-imagepicker-2.1\AndroidManifest.xml:17:21-76
+activity#com.github.dhaval2404.imagepicker.ImagePickerActivity
+ADDED from [com.github.dhaval2404:imagepicker:2.1] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\f3de620cdbc2b046334b03693bd62170\transformed\jetified-imagepicker-2.1\AndroidManifest.xml:22:9-25:68
+	android:screenOrientation
+		ADDED from [com.github.dhaval2404:imagepicker:2.1] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\f3de620cdbc2b046334b03693bd62170\transformed\jetified-imagepicker-2.1\AndroidManifest.xml:24:13-52
+	android:theme
+		ADDED from [com.github.dhaval2404:imagepicker:2.1] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\f3de620cdbc2b046334b03693bd62170\transformed\jetified-imagepicker-2.1\AndroidManifest.xml:25:13-65
+	android:name
+		ADDED from [com.github.dhaval2404:imagepicker:2.1] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\f3de620cdbc2b046334b03693bd62170\transformed\jetified-imagepicker-2.1\AndroidManifest.xml:23:13-81
+activity#com.yalantis.ucrop.UCropActivity
+ADDED from [com.github.dhaval2404:imagepicker:2.1] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\f3de620cdbc2b046334b03693bd62170\transformed\jetified-imagepicker-2.1\AndroidManifest.xml:26:9-29:72
+	android:screenOrientation
+		ADDED from [com.github.dhaval2404:imagepicker:2.1] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\f3de620cdbc2b046334b03693bd62170\transformed\jetified-imagepicker-2.1\AndroidManifest.xml:28:13-49
+	android:theme
+		ADDED from [com.github.dhaval2404:imagepicker:2.1] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\f3de620cdbc2b046334b03693bd62170\transformed\jetified-imagepicker-2.1\AndroidManifest.xml:29:13-69
+	android:name
+		ADDED from [com.github.dhaval2404:imagepicker:2.1] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\f3de620cdbc2b046334b03693bd62170\transformed\jetified-imagepicker-2.1\AndroidManifest.xml:27:13-60
+provider#com.github.dhaval2404.imagepicker.ImagePickerFileProvider
+ADDED from [com.github.dhaval2404:imagepicker:2.1] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\f3de620cdbc2b046334b03693bd62170\transformed\jetified-imagepicker-2.1\AndroidManifest.xml:31:9-39:20
+	android:grantUriPermissions
+		ADDED from [com.github.dhaval2404:imagepicker:2.1] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\f3de620cdbc2b046334b03693bd62170\transformed\jetified-imagepicker-2.1\AndroidManifest.xml:35:13-47
+	android:authorities
+		ADDED from [com.github.dhaval2404:imagepicker:2.1] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\f3de620cdbc2b046334b03693bd62170\transformed\jetified-imagepicker-2.1\AndroidManifest.xml:33:13-72
+	android:exported
+		ADDED from [com.github.dhaval2404:imagepicker:2.1] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\f3de620cdbc2b046334b03693bd62170\transformed\jetified-imagepicker-2.1\AndroidManifest.xml:34:13-37
+	android:name
+		ADDED from [com.github.dhaval2404:imagepicker:2.1] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\f3de620cdbc2b046334b03693bd62170\transformed\jetified-imagepicker-2.1\AndroidManifest.xml:32:13-85
+uses-feature#0x00020000
+ADDED from [com.google.android.gms:play-services-maps:19.0.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\3904189f5721b28505e3e2794bbd0e67\transformed\jetified-play-services-maps-19.0.0\AndroidManifest.xml:26:5-28:35
+	android:glEsVersion
+		ADDED from [com.google.android.gms:play-services-maps:19.0.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\3904189f5721b28505e3e2794bbd0e67\transformed\jetified-play-services-maps-19.0.0\AndroidManifest.xml:27:9-41
+	android:required
+		ADDED from [com.google.android.gms:play-services-maps:19.0.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\3904189f5721b28505e3e2794bbd0e67\transformed\jetified-play-services-maps-19.0.0\AndroidManifest.xml:28:9-32
+package#com.google.android.apps.maps
+ADDED from [com.google.android.gms:play-services-maps:19.0.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\3904189f5721b28505e3e2794bbd0e67\transformed\jetified-play-services-maps-19.0.0\AndroidManifest.xml:33:9-64
+	android:name
+		ADDED from [com.google.android.gms:play-services-maps:19.0.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\3904189f5721b28505e3e2794bbd0e67\transformed\jetified-play-services-maps-19.0.0\AndroidManifest.xml:33:18-61
+uses-library#org.apache.http.legacy
+ADDED from [com.google.android.gms:play-services-maps:19.0.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\3904189f5721b28505e3e2794bbd0e67\transformed\jetified-play-services-maps-19.0.0\AndroidManifest.xml:39:9-41:40
+	android:required
+		ADDED from [com.google.android.gms:play-services-maps:19.0.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\3904189f5721b28505e3e2794bbd0e67\transformed\jetified-play-services-maps-19.0.0\AndroidManifest.xml:41:13-37
+	android:name
+		ADDED from [com.google.android.gms:play-services-maps:19.0.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\3904189f5721b28505e3e2794bbd0e67\transformed\jetified-play-services-maps-19.0.0\AndroidManifest.xml:40:13-50
+activity#com.google.android.gms.common.api.GoogleApiActivity
+ADDED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\5cbb3ec278a9c82f991fc579a3481198\transformed\jetified-play-services-base-18.5.0\AndroidManifest.xml:5:9-173
+	android:exported
+		ADDED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\5cbb3ec278a9c82f991fc579a3481198\transformed\jetified-play-services-base-18.5.0\AndroidManifest.xml:5:146-170
+	android:theme
+		ADDED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\5cbb3ec278a9c82f991fc579a3481198\transformed\jetified-play-services-base-18.5.0\AndroidManifest.xml:5:86-145
+	android:name
+		ADDED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\5cbb3ec278a9c82f991fc579a3481198\transformed\jetified-play-services-base-18.5.0\AndroidManifest.xml:5:19-85
+meta-data#com.google.android.gms.version
+ADDED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\96a621fa47fe255a9728959964e0b419\transformed\jetified-play-services-basement-18.4.0\AndroidManifest.xml:6:9-122
+	android:value
+		ADDED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\96a621fa47fe255a9728959964e0b419\transformed\jetified-play-services-basement-18.4.0\AndroidManifest.xml:6:66-119
+	android:name
+		ADDED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\96a621fa47fe255a9728959964e0b419\transformed\jetified-play-services-basement-18.4.0\AndroidManifest.xml:6:20-65
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\368e37a9e7c67552b51541edc23ba561\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\619e02f535322f89f29023004f218d72\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\619e02f535322f89f29023004f218d72\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\87f9ef30aa066cc534842f8a9f313072\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\87f9ef30aa066cc534842f8a9f313072\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\f35cff44b631abe6e89c1b3021a17ded\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\f35cff44b631abe6e89c1b3021a17ded\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\368e37a9e7c67552b51541edc23ba561\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\368e37a9e7c67552b51541edc23ba561\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\368e37a9e7c67552b51541edc23ba561\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\368e37a9e7c67552b51541edc23ba561\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\368e37a9e7c67552b51541edc23ba561\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\368e37a9e7c67552b51541edc23ba561\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\368e37a9e7c67552b51541edc23ba561\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:30:17-75
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\619e02f535322f89f29023004f218d72\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\619e02f535322f89f29023004f218d72\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\619e02f535322f89f29023004f218d72\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:30:17-78
+uses-library#androidx.window.extensions
+ADDED from [androidx.window:window:1.0.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\bb3910e48065e6aa6fa92252f1171225\transformed\jetified-window-1.0.0\AndroidManifest.xml:25:9-27:40
+	android:required
+		ADDED from [androidx.window:window:1.0.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\bb3910e48065e6aa6fa92252f1171225\transformed\jetified-window-1.0.0\AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.window:window:1.0.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\bb3910e48065e6aa6fa92252f1171225\transformed\jetified-window-1.0.0\AndroidManifest.xml:26:13-54
+uses-library#androidx.window.sidecar
+ADDED from [androidx.window:window:1.0.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\bb3910e48065e6aa6fa92252f1171225\transformed\jetified-window-1.0.0\AndroidManifest.xml:28:9-30:40
+	android:required
+		ADDED from [androidx.window:window:1.0.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\bb3910e48065e6aa6fa92252f1171225\transformed\jetified-window-1.0.0\AndroidManifest.xml:30:13-37
+	android:name
+		ADDED from [androidx.window:window:1.0.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\bb3910e48065e6aa6fa92252f1171225\transformed\jetified-window-1.0.0\AndroidManifest.xml:29:13-51
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\e7e5e707163ef4d666c64ef7fe301c2c\transformed\core-1.13.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\e7e5e707163ef4d666c64ef7fe301c2c\transformed\core-1.13.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\e7e5e707163ef4d666c64ef7fe301c2c\transformed\core-1.13.0\AndroidManifest.xml:23:9-81
+permission#com.fooddelivery.driver.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\e7e5e707163ef4d666c64ef7fe301c2c\transformed\core-1.13.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\e7e5e707163ef4d666c64ef7fe301c2c\transformed\core-1.13.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\e7e5e707163ef4d666c64ef7fe301c2c\transformed\core-1.13.0\AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\e7e5e707163ef4d666c64ef7fe301c2c\transformed\core-1.13.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\e7e5e707163ef4d666c64ef7fe301c2c\transformed\core-1.13.0\AndroidManifest.xml:26:22-94
+uses-permission#com.fooddelivery.driver.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\e7e5e707163ef4d666c64ef7fe301c2c\transformed\core-1.13.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.0] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\e7e5e707163ef4d666c64ef7fe301c2c\transformed\core-1.13.0\AndroidManifest.xml:26:22-94
+supports-screens
+ADDED from [org.osmdroid:osmdroid-android:6.1.18] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\6101362ab388ff9bb0d58ca4e1a449ab\transformed\jetified-osmdroid-android-6.1.18\AndroidManifest.xml:9:5-12:40
+	android:largeScreens
+		ADDED from [org.osmdroid:osmdroid-android:6.1.18] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\6101362ab388ff9bb0d58ca4e1a449ab\transformed\jetified-osmdroid-android-6.1.18\AndroidManifest.xml:11:9-36
+	android:normalScreens
+		ADDED from [org.osmdroid:osmdroid-android:6.1.18] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\6101362ab388ff9bb0d58ca4e1a449ab\transformed\jetified-osmdroid-android-6.1.18\AndroidManifest.xml:12:9-37
+	android:anyDensity
+		ADDED from [org.osmdroid:osmdroid-android:6.1.18] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\6101362ab388ff9bb0d58ca4e1a449ab\transformed\jetified-osmdroid-android-6.1.18\AndroidManifest.xml:10:9-34
+uses-feature#android.hardware.location.network
+ADDED from [org.osmdroid:osmdroid-android:6.1.18] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\6101362ab388ff9bb0d58ca4e1a449ab\transformed\jetified-osmdroid-android-6.1.18\AndroidManifest.xml:14:5-16:36
+	android:required
+		ADDED from [org.osmdroid:osmdroid-android:6.1.18] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\6101362ab388ff9bb0d58ca4e1a449ab\transformed\jetified-osmdroid-android-6.1.18\AndroidManifest.xml:16:9-33
+	android:name
+		ADDED from [org.osmdroid:osmdroid-android:6.1.18] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\6101362ab388ff9bb0d58ca4e1a449ab\transformed\jetified-osmdroid-android-6.1.18\AndroidManifest.xml:15:9-57
+uses-feature#android.hardware.telephony
+ADDED from [org.osmdroid:osmdroid-android:6.1.18] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\6101362ab388ff9bb0d58ca4e1a449ab\transformed\jetified-osmdroid-android-6.1.18\AndroidManifest.xml:20:5-22:36
+	android:required
+		ADDED from [org.osmdroid:osmdroid-android:6.1.18] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\6101362ab388ff9bb0d58ca4e1a449ab\transformed\jetified-osmdroid-android-6.1.18\AndroidManifest.xml:22:9-33
+	android:name
+		ADDED from [org.osmdroid:osmdroid-android:6.1.18] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\6101362ab388ff9bb0d58ca4e1a449ab\transformed\jetified-osmdroid-android-6.1.18\AndroidManifest.xml:21:9-50
+uses-feature#android.hardware.wifi
+ADDED from [org.osmdroid:osmdroid-android:6.1.18] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\6101362ab388ff9bb0d58ca4e1a449ab\transformed\jetified-osmdroid-android-6.1.18\AndroidManifest.xml:23:5-25:36
+	android:required
+		ADDED from [org.osmdroid:osmdroid-android:6.1.18] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\6101362ab388ff9bb0d58ca4e1a449ab\transformed\jetified-osmdroid-android-6.1.18\AndroidManifest.xml:25:9-33
+	android:name
+		ADDED from [org.osmdroid:osmdroid-android:6.1.18] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\6101362ab388ff9bb0d58ca4e1a449ab\transformed\jetified-osmdroid-android-6.1.18\AndroidManifest.xml:24:9-45
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\87f9ef30aa066cc534842f8a9f313072\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\87f9ef30aa066cc534842f8a9f313072\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\87f9ef30aa066cc534842f8a9f313072\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\87f9ef30aa066cc534842f8a9f313072\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\87f9ef30aa066cc534842f8a9f313072\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\87f9ef30aa066cc534842f8a9f313072\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\87f9ef30aa066cc534842f8a9f313072\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\87f9ef30aa066cc534842f8a9f313072\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\87f9ef30aa066cc534842f8a9f313072\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\87f9ef30aa066cc534842f8a9f313072\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\87f9ef30aa066cc534842f8a9f313072\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\87f9ef30aa066cc534842f8a9f313072\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\87f9ef30aa066cc534842f8a9f313072\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\87f9ef30aa066cc534842f8a9f313072\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\87f9ef30aa066cc534842f8a9f313072\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\87f9ef30aa066cc534842f8a9f313072\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\87f9ef30aa066cc534842f8a9f313072\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\87f9ef30aa066cc534842f8a9f313072\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\87f9ef30aa066cc534842f8a9f313072\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\87f9ef30aa066cc534842f8a9f313072\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\DELL\.gradle-vscode-android-ide-extension\caches\transforms-4\87f9ef30aa066cc534842f8a9f313072\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:50:25-92

@@ -1,0 +1,68 @@
+name: food_delivery_driver
+description: Ứng dụng tài xế giao đồ ăn với chatbot AI
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # HTTP và API
+  http: ^1.2.2
+  dio: ^5.7.0
+
+  # State management
+  provider: ^6.1.2
+
+  # Lưu trữ local
+  shared_preferences: ^2.3.2
+  flutter_secure_storage: ^9.2.2
+
+  # Google Maps và vị trí
+  google_maps_flutter: ^2.9.0
+  geolocator: ^13.0.1
+  geocoding: ^3.0.0
+
+  # UI components
+  cached_network_image: ^3.4.1
+  image_picker: ^1.1.2
+  flutter_svg: ^2.0.10+1
+  lottie: ^3.1.2
+  shimmer: ^3.0.0
+  fl_chart: ^0.69.0
+
+  # Tiện ích
+  intl: ^0.19.0
+  url_launcher: ^6.3.1
+  permission_handler: ^11.3.1
+  connectivity_plus: ^6.1.0
+  timeago: ^3.7.0
+  uuid: ^4.5.1
+
+  # Icons
+  cupertino_icons: ^1.0.8
+  material_symbols_icons: ^4.2771.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/icons/
+
+  fonts:
+    - family: Roboto
+      fonts:
+        - asset: assets/fonts/Roboto-Regular.ttf
+        - asset: assets/fonts/Roboto-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/Roboto-Medium.ttf
+          weight: 500

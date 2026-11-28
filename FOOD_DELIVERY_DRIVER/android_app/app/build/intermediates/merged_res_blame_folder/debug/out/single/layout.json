@@ -1,0 +1,86 @@
+[
+    {
+        "merged": "com.fooddelivery.driver.app-mergeDebugResources-3:/layout/activity_splash.xml",
+        "source": "com.fooddelivery.driver.app-main-6:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "com.fooddelivery.driver.app-mergeDebugResources-3:/layout/fragment_home.xml",
+        "source": "com.fooddelivery.driver.app-main-6:/layout/fragment_home.xml"
+    },
+    {
+        "merged": "com.fooddelivery.driver.app-mergeDebugResources-3:/layout/item_earning.xml",
+        "source": "com.fooddelivery.driver.app-main-6:/layout/item_earning.xml"
+    },
+    {
+        "merged": "com.fooddelivery.driver.app-mergeDebugResources-3:/layout/activity_map.xml",
+        "source": "com.fooddelivery.driver.app-main-6:/layout/activity_map.xml"
+    },
+    {
+        "merged": "com.fooddelivery.driver.app-mergeDebugResources-3:/layout/activity_chat.xml",
+        "source": "com.fooddelivery.driver.app-main-6:/layout/activity_chat.xml"
+    },
+    {
+        "merged": "com.fooddelivery.driver.app-mergeDebugResources-3:/layout/activity_edit_profile.xml",
+        "source": "com.fooddelivery.driver.app-main-6:/layout/activity_edit_profile.xml"
+    },
+    {
+        "merged": "com.fooddelivery.driver.app-mergeDebugResources-3:/layout/activity_login.xml",
+        "source": "com.fooddelivery.driver.app-main-6:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.fooddelivery.driver.app-mergeDebugResources-3:/layout/item_order_timeline.xml",
+        "source": "com.fooddelivery.driver.app-main-6:/layout/item_order_timeline.xml"
+    },
+    {
+        "merged": "com.fooddelivery.driver.app-mergeDebugResources-3:/layout/activity_notifications.xml",
+        "source": "com.fooddelivery.driver.app-main-6:/layout/activity_notifications.xml"
+    },
+    {
+        "merged": "com.fooddelivery.driver.app-mergeDebugResources-3:/layout/fragment_map.xml",
+        "source": "com.fooddelivery.driver.app-main-6:/layout/fragment_map.xml"
+    },
+    {
+        "merged": "com.fooddelivery.driver.app-mergeDebugResources-3:/layout/activity_delivery_confirm.xml",
+        "source": "com.fooddelivery.driver.app-main-6:/layout/activity_delivery_confirm.xml"
+    },
+    {
+        "merged": "com.fooddelivery.driver.app-mergeDebugResources-3:/layout/item_order.xml",
+        "source": "com.fooddelivery.driver.app-main-6:/layout/item_order.xml"
+    },
+    {
+        "merged": "com.fooddelivery.driver.app-mergeDebugResources-3:/layout/fragment_profile.xml",
+        "source": "com.fooddelivery.driver.app-main-6:/layout/fragment_profile.xml"
+    },
+    {
+        "merged": "com.fooddelivery.driver.app-mergeDebugResources-3:/layout/fragment_orders.xml",
+        "source": "com.fooddelivery.driver.app-main-6:/layout/fragment_orders.xml"
+    },
+    {
+        "merged": "com.fooddelivery.driver.app-mergeDebugResources-3:/layout/item_chat_message.xml",
+        "source": "com.fooddelivery.driver.app-main-6:/layout/item_chat_message.xml"
+    },
+    {
+        "merged": "com.fooddelivery.driver.app-mergeDebugResources-3:/layout/fragment_earnings.xml",
+        "source": "com.fooddelivery.driver.app-main-6:/layout/fragment_earnings.xml"
+    },
+    {
+        "merged": "com.fooddelivery.driver.app-mergeDebugResources-3:/layout/activity_register.xml",
+        "source": "com.fooddelivery.driver.app-main-6:/layout/activity_register.xml"
+    },
+    {
+        "merged": "com.fooddelivery.driver.app-mergeDebugResources-3:/layout/activity_order_detail.xml",
+        "source": "com.fooddelivery.driver.app-main-6:/layout/activity_order_detail.xml"
+    },
+    {
+        "merged": "com.fooddelivery.driver.app-mergeDebugResources-3:/layout/item_order_food.xml",
+        "source": "com.fooddelivery.driver.app-main-6:/layout/item_order_food.xml"
+    },
+    {
+        "merged": "com.fooddelivery.driver.app-mergeDebugResources-3:/layout/item_notification.xml",
+        "source": "com.fooddelivery.driver.app-main-6:/layout/item_notification.xml"
+    },
+    {
+        "merged": "com.fooddelivery.driver.app-mergeDebugResources-3:/layout/activity_main.xml",
+        "source": "com.fooddelivery.driver.app-main-6:/layout/activity_main.xml"
+    }
+]

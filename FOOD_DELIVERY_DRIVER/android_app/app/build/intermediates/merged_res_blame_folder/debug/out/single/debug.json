@@ -1,0 +1,162 @@
+[
+    {
+        "merged": "com.fooddelivery.driver.app-merged_res-4:/layout_fragment_orders.xml.flat",
+        "source": "com.fooddelivery.driver.app-main-6:/layout/fragment_orders.xml"
+    },
+    {
+        "merged": "com.fooddelivery.driver.app-merged_res-4:/drawable_bg_gradient_primary.xml.flat",
+        "source": "com.fooddelivery.driver.app-main-6:/drawable/bg_gradient_primary.xml"
+    },
+    {
+        "merged": "com.fooddelivery.driver.app-merged_res-4:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.fooddelivery.driver.app-main-6:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.fooddelivery.driver.app-merged_res-4:/layout_item_chat_message.xml.flat",
+        "source": "com.fooddelivery.driver.app-main-6:/layout/item_chat_message.xml"
+    },
+    {
+        "merged": "com.fooddelivery.driver.app-merged_res-4:/layout_activity_edit_profile.xml.flat",
+        "source": "com.fooddelivery.driver.app-main-6:/layout/activity_edit_profile.xml"
+    },
+    {
+        "merged": "com.fooddelivery.driver.app-merged_res-4:/menu_bottom_nav_menu.xml.flat",
+        "source": "com.fooddelivery.driver.app-main-6:/menu/bottom_nav_menu.xml"
+    },
+    {
+        "merged": "com.fooddelivery.driver.app-merged_res-4:/layout_activity_main.xml.flat",
+        "source": "com.fooddelivery.driver.app-main-6:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.fooddelivery.driver.app-merged_res-4:/xml_file_paths.xml.flat",
+        "source": "com.fooddelivery.driver.app-main-6:/xml/file_paths.xml"
+    },
+    {
+        "merged": "com.fooddelivery.driver.app-merged_res-4:/drawable_ic_earnings.xml.flat",
+        "source": "com.fooddelivery.driver.app-main-6:/drawable/ic_earnings.xml"
+    },
+    {
+        "merged": "com.fooddelivery.driver.app-merged_res-4:/layout_item_earning.xml.flat",
+        "source": "com.fooddelivery.driver.app-main-6:/layout/item_earning.xml"
+    },
+    {
+        "merged": "com.fooddelivery.driver.app-merged_res-4:/layout_activity_notifications.xml.flat",
+        "source": "com.fooddelivery.driver.app-main-6:/layout/activity_notifications.xml"
+    },
+    {
+        "merged": "com.fooddelivery.driver.app-merged_res-4:/drawable_ic_home.xml.flat",
+        "source": "com.fooddelivery.driver.app-main-6:/drawable/ic_home.xml"
+    },
+    {
+        "merged": "com.fooddelivery.driver.app-merged_res-4:/layout_fragment_profile.xml.flat",
+        "source": "com.fooddelivery.driver.app-main-6:/layout/fragment_profile.xml"
+    },
+    {
+        "merged": "com.fooddelivery.driver.app-merged_res-4:/layout_item_order_timeline.xml.flat",
+        "source": "com.fooddelivery.driver.app-main-6:/layout/item_order_timeline.xml"
+    },
+    {
+        "merged": "com.fooddelivery.driver.app-merged_res-4:/layout_activity_login.xml.flat",
+        "source": "com.fooddelivery.driver.app-main-6:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.fooddelivery.driver.app-merged_res-4:/drawable_bg_card_rounded.xml.flat",
+        "source": "com.fooddelivery.driver.app-main-6:/drawable/bg_card_rounded.xml"
+    },
+    {
+        "merged": "com.fooddelivery.driver.app-merged_res-4:/layout_item_notification.xml.flat",
+        "source": "com.fooddelivery.driver.app-main-6:/layout/item_notification.xml"
+    },
+    {
+        "merged": "com.fooddelivery.driver.app-merged_res-4:/drawable_ic_delivery.xml.flat",
+        "source": "com.fooddelivery.driver.app-main-6:/drawable/ic_delivery.xml"
+    },
+    {
+        "merged": "com.fooddelivery.driver.app-merged_res-4:/layout_fragment_map.xml.flat",
+        "source": "com.fooddelivery.driver.app-main-6:/layout/fragment_map.xml"
+    },
+    {
+        "merged": "com.fooddelivery.driver.app-merged_res-4:/layout_activity_register.xml.flat",
+        "source": "com.fooddelivery.driver.app-main-6:/layout/activity_register.xml"
+    },
+    {
+        "merged": "com.fooddelivery.driver.app-merged_res-4:/layout_activity_map.xml.flat",
+        "source": "com.fooddelivery.driver.app-main-6:/layout/activity_map.xml"
+    },
+    {
+        "merged": "com.fooddelivery.driver.app-merged_res-4:/xml_backup_rules.xml.flat",
+        "source": "com.fooddelivery.driver.app-main-6:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.fooddelivery.driver.app-merged_res-4:/drawable_ic_profile.xml.flat",
+        "source": "com.fooddelivery.driver.app-main-6:/drawable/ic_profile.xml"
+    },
+    {
+        "merged": "com.fooddelivery.driver.app-merged_res-4:/drawable_bg_chat_bot.xml.flat",
+        "source": "com.fooddelivery.driver.app-main-6:/drawable/bg_chat_bot.xml"
+    },
+    {
+        "merged": "com.fooddelivery.driver.app-merged_res-4:/layout_item_order.xml.flat",
+        "source": "com.fooddelivery.driver.app-main-6:/layout/item_order.xml"
+    },
+    {
+        "merged": "com.fooddelivery.driver.app-merged_res-4:/layout_activity_chat.xml.flat",
+        "source": "com.fooddelivery.driver.app-main-6:/layout/activity_chat.xml"
+    },
+    {
+        "merged": "com.fooddelivery.driver.app-merged_res-4:/xml_data_extraction_rules.xml.flat",
+        "source": "com.fooddelivery.driver.app-main-6:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.fooddelivery.driver.app-merged_res-4:/drawable_bg_chat_user.xml.flat",
+        "source": "com.fooddelivery.driver.app-main-6:/drawable/bg_chat_user.xml"
+    },
+    {
+        "merged": "com.fooddelivery.driver.app-merged_res-4:/layout_activity_delivery_confirm.xml.flat",
+        "source": "com.fooddelivery.driver.app-main-6:/layout/activity_delivery_confirm.xml"
+    },
+    {
+        "merged": "com.fooddelivery.driver.app-merged_res-4:/layout_fragment_home.xml.flat",
+        "source": "com.fooddelivery.driver.app-main-6:/layout/fragment_home.xml"
+    },
+    {
+        "merged": "com.fooddelivery.driver.app-merged_res-4:/layout_activity_order_detail.xml.flat",
+        "source": "com.fooddelivery.driver.app-main-6:/layout/activity_order_detail.xml"
+    },
+    {
+        "merged": "com.fooddelivery.driver.app-merged_res-4:/layout_item_order_food.xml.flat",
+        "source": "com.fooddelivery.driver.app-main-6:/layout/item_order_food.xml"
+    },
+    {
+        "merged": "com.fooddelivery.driver.app-merged_res-4:/layout_activity_splash.xml.flat",
+        "source": "com.fooddelivery.driver.app-main-6:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "com.fooddelivery.driver.app-merged_res-4:/drawable_ic_orders.xml.flat",
+        "source": "com.fooddelivery.driver.app-main-6:/drawable/ic_orders.xml"
+    },
+    {
+        "merged": "com.fooddelivery.driver.app-merged_res-4:/drawable_ic_chat.xml.flat",
+        "source": "com.fooddelivery.driver.app-main-6:/drawable/ic_chat.xml"
+    },
+    {
+        "merged": "com.fooddelivery.driver.app-merged_res-4:/layout_fragment_earnings.xml.flat",
+        "source": "com.fooddelivery.driver.app-main-6:/layout/fragment_earnings.xml"
+    },
+    {
+        "merged": "com.fooddelivery.driver.app-merged_res-4:/drawable_bg_badge.xml.flat",
+        "source": "com.fooddelivery.driver.app-main-6:/drawable/bg_badge.xml"
+    },
+    {
+        "merged": "com.fooddelivery.driver.app-merged_res-4:/drawable_ic_map.xml.flat",
+        "source": "com.fooddelivery.driver.app-main-6:/drawable/ic_map.xml"
+    },
+    {
+        "merged": "com.fooddelivery.driver.app-merged_res-4:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.fooddelivery.driver.app-main-6:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.fooddelivery.driver.app-merged_res-4:/drawable_ic_map_pin.xml.flat",
+        "source": "com.fooddelivery.driver.app-main-6:/drawable/ic_map_pin.xml"
+    }
+]
